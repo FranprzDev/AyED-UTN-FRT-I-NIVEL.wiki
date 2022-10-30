@@ -1,27 +1,26 @@
 _**# Algoritmos y Estructura de Datos I**_
 _**## Programación (Primer Nivel)**_
 
-** Temas comprendidos durante el cursado: **
+** Temas comprendidos durante el cursado: ** <br><br>
 
 
-1. **Lógica de la Programación**
+1. **Lógica de la Programación** <br><br>
 2. **Lenguaje de Programación (C) **
     > _el que usa printf()_
-3. **Utilizar las sentencias de condición**
-4. **Usar la sentencia switch**
-5. **Usar los ciclos repetitivos**
-    >   **do{}while(); while(){}; for();**
+3. **Utilizar las sentencias de condición** <br><br>
+4. **Usar la sentencia switch** <br><br>
+5. **Usar los ciclos repetitivos** <br>
+    >   **do{}while(); while(){}; for();** <br>
 6. **Funciones en C**
-    >  Con y Sin Tipo
-    >  Taller de GIT (2021-2022)
+    >  Con y Sin Tipo <br>
+    >  Taller de GIT (2021-2022) 
 7. Arreglos Dimensionales.
-    > Unidimensionales (Vectores)
-    > Bidimensionales (Matrices)
-    > N-Dimensionales (Tridimensioanales)
+    > Unidimensionales (Vectores) <br>
+    > Bidimensionales (Matrices) <br>
+    > N-Dimensionales (Tridimensioanales)<br>
 8. **Librería <string.h>**
     > **Cadena de Caracteres (Strings en C)**
-9. **Registros**
-10. **Archivos**
-11. **Archivos**
-12. **Pilas y Colas**
+9. **Registros** <br><br>
+10. **Archivos** <br><br>
+11. **Pilas y Colas** <br><br>
 
