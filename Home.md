@@ -13,6 +13,7 @@ _**## Programación (Primer Nivel)**_
     >   **do{}while(); while(){}; for();**
 6. **Funciones en C**
     >  Con y Sin Tipo
+    >  Taller de GIT (2021-2022)
 7. Arreglos Dimensionales.
     > Unidimensionales (Vectores)
     > Bidimensionales (Matrices)
